@@ -1,8 +1,8 @@
 {
-  "versionCode": 40,
-  "versionName": "1.13.3",
-  "apkUrl": "https://github.com/laosu825/linksaver/releases/download/v1.13.3/YuNiToolbox-v1.13.3.apk",
-  "apkUrlFast": "https://aka.doubaocdn.com/s/XDfYktsMto",
-  "apkSize": 5751900,
-  "note": "安装包位置改为可直接点开设置；修复最新版仍提示安装；单条下载显示进度；视频都有预览图。"
+  "versionCode": 48,
+  "versionName": "1.13.11",
+  "apkUrl": "https://github.com/laosu825/linksaver/releases/download/v1.13.11/YuNiToolbox-v1.13.11.apk",
+  "apkUrlFast": "https://aka.doubaocdn.com/s/vKNjjsgRDY",
+  "apkSize": 5851909,
+  "note": "抖音解析提速到3到5秒，修读取页卡死，解析25秒硬超时"
 }
