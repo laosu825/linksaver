@@ -1,8 +1,8 @@
 {
-  "versionCode": 48,
-  "versionName": "1.13.11",
-  "apkUrl": "https://github.com/laosu825/linksaver/releases/download/v1.13.11/YuNiToolbox-v1.13.11.apk",
-  "apkUrlFast": "https://aka.doubaocdn.com/s/vKNjjsgRDY",
-  "apkSize": 5851909,
-  "note": "抖音解析提速到3到5秒，修读取页卡死，解析25秒硬超时"
+  "versionCode": 49,
+  "versionName": "1.13.12",
+  "apkUrl": "https://github.com/laosu825/linksaver/releases/download/v1.13.12/YuNiToolbox-v1.13.12.apk",
+  "apkUrlFast": "https://aka.doubaocdn.com/s/Zh1gnNFWGe",
+  "apkSize": 5760568,
+  "note": "检查更新支持多地址并行，下载多源回退并加卡住检测"
 }
