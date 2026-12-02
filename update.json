@@ -1,8 +1,8 @@
 {
-  "versionCode": 51,
-  "versionName": "1.13.14",
-  "apkUrl": "https://github.com/laosu825/linksaver/releases/download/v1.13.14/YuNiToolbox-v1.13.14.apk",
-  "apkUrlFast": "https://aka.doubaocdn.com/s/b7nyhUg0ii",
-  "apkSize": 5763348,
-  "note": "解析不再跳界面；读不到自动换通道；动图视频可识别；检查更新取最高版本"
+  "versionCode": 52,
+  "versionName": "1.13.15",
+  "apkUrl": "https://github.com/laosu825/linksaver/releases/download/v1.13.15/YuNiToolbox-v1.13.15.apk",
+  "apkUrlFast": "https://aka.doubaocdn.com/s/iu2ZwnAD9x",
+  "apkSize": 5764020,
+  "note": "预览独立任务，返回直接回原 App；纸飞机视频多通道取直链"
 }
