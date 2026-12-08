@@ -1,8 +1,8 @@
 {
-  "versionCode": 55,
-  "versionName": "1.13.18",
-  "apkUrl": "https://github.com/laosu825/linksaver/releases/download/v1.13.18/YuNiToolbox-v1.13.18.apk",
-  "apkUrlFast": "https://aka.doubaocdn.com/s/3LfdinRGjL",
-  "apkSize": 5768628,
-  "note": "修粘贴后输入框丢内容；长按解析可强制重新解析"
+  "versionCode": 56,
+  "versionName": "1.13.19",
+  "apkUrl": "https://github.com/laosu825/linksaver/releases/download/v1.13.19/YuNiToolbox-v1.13.19.apk",
+  "apkUrlFast": "https://aka.doubaocdn.com/s/VzZ390SXkU",
+  "apkSize": 5893822,
+  "note": "新增复制即自动解析；保存成功提示；下载加固不再卡住"
 }
