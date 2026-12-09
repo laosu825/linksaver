@@ -1,1 +1,1 @@
-{"versionCode":61,"versionName":"1.13.24","apkUrl":"https://github.com/laosu825/linksaver/releases/download/v1.13.24/YuNiToolbox-v1.13.24.apk","apkUrlFast":"https://aka.doubaocdn.com/s/yJQtEcjdxm","apkSize":5792437,"note":"无障碍缺失时弹窗引导；无无障碍可单击悬浮球直接解析保存"}
+{"versionCode":62,"versionName":"1.13.25","apkUrl":"https://github.com/laosu825/linksaver/releases/download/v1.13.25/YuNiToolbox-v1.13.25.apk","apkUrlFast":"https://aka.doubaocdn.com/s/c0dfXp0XPk","apkSize":5792797,"note":"修复自动解析抢占输入焦点导致键盘被收起的问题"}
