@@ -1,1 +1,1 @@
-{"versionCode":62,"versionName":"1.13.25","apkUrl":"https://github.com/laosu825/linksaver/releases/download/v1.13.25/YuNiToolbox-v1.13.25.apk","apkUrlFast":"https://aka.doubaocdn.com/s/c0dfXp0XPk","apkSize":5792797,"note":"修复自动解析抢占输入焦点导致键盘被收起的问题"}
+{"versionCode":63,"versionName":"1.13.26","apkUrl":"https://github.com/laosu825/linksaver/releases/download/v1.13.26/YuNiToolbox-v1.13.26.apk","apkUrlFast":"https://aka.doubaocdn.com/s/fPcfxTsdvN","apkSize":5793521,"note":"修复推特/X 新推文解析失败（多入口回退+重试）"}
