@@ -1,1 +1,1 @@
-{"versionCode":63,"versionName":"1.13.26","apkUrl":"https://github.com/laosu825/linksaver/releases/download/v1.13.26/YuNiToolbox-v1.13.26.apk","apkUrlFast":"https://aka.doubaocdn.com/s/fPcfxTsdvN","apkSize":5793521,"note":"修复推特/X 新推文解析失败（多入口回退+重试）"}
+{"versionCode": 63, "versionName": "1.13.26", "apkUrl": "https://github.com/laosu825/linksaver/releases/download/v1.13.26/YuNiToolbox-v1.13.26.apk", "apkUrlFast": "https://aka.doubaocdn.com/s/cDL92QqSco", "apkSize": 5805463, "note": "修复 X/推特链接偶发解析失败（接口 404 时自动重试并切换备用源）"}
