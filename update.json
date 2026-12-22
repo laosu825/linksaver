@@ -1,1 +1,1 @@
-{"versionCode": 64, "versionName": "1.13.27", "apkUrl": "https://github.com/laosu825/linksaver/releases/download/v1.13.27/YuNiToolbox-v1.13.27.apk", "apkUrlFast": "https://aka.doubaocdn.com/s/6hJGwaM7GI", "apkSize": 5795389, "note": "推特解析改用 vxtwitter 主源（绕过 Cloudflare 人机验证），修复带敏感标记/新推文 fxtwitter 一律 404 的问题"}
+{"versionCode": 65, "versionName": "1.13.28", "apkUrl": "https://github.com/laosu825/linksaver/releases/download/v1.13.28/YuNiToolbox-v1.13.28.apk", "apkUrlFast": "https://aka.doubaocdn.com/s/oXIsWkXmUl", "apkSize": 5797529, "note": "修复推特视频下载失败：下载超时放宽，推特视频源自动换请求头重试"}
